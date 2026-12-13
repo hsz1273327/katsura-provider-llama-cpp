@@ -1,0 +1,22 @@
+{
+  "name": "katsura-provider-llama-cpp",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "OpenKatsura provider plugin for llama.cpp local GGUF runtime (Plugin Protocol 1.1)",
+  "license": "Apache-2.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hsz1273327/katsura-provider-llama-cpp.git"
+  },
+  "keywords": [
+    "openkatsura",
+    "openkatsura-plugin",
+    "llama.cpp",
+    "gguf",
+    "local-llm"
+  ]
+}
